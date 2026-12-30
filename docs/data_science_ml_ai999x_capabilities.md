@@ -5032,20 +5032,20 @@ $$
 
 ```python
 data_science_ml_ai999x.solve('ml_transformer_parameter_count', d_model=512, n_heads=8, d_ff=2048, n_layers=6)
-# -> attention = 1.05062e+06, feed_forward = 2.09971e+06, layer_norms = 2048, per_layer = 3.15238e+06, total = 1.89143e+07   (SOLVED)
+# -> attention = 1050624, feed_forward = 2099712, layer_norms = 2048, per_layer = 3152384, total = 18914304   (SOLVED)
 ```
 
 ```python
 data_science_ml_ai999x.solve('ml_transformer_parameter_count', d_model=768, n_heads=12, d_ff=3072, n_layers=12)
-# -> attention = 2.36237e+06, feed_forward = 4.72243e+06, layer_norms = 3072, per_layer = 7.08787e+06, total = 8.50545e+07   (SOLVED)
+# -> attention = 2362368, feed_forward = 4722432, layer_norms = 3072, per_layer = 7087872, total = 85054464   (SOLVED)
 ```
 
 **Questions in words (documented forms), as executed:**
 
 | question | outcome | result |
 |---|---|---|
-| Transformer parameter count: d_model = 512, n_heads = 8, d_ff = 2048, n_layers = 6 | SOLVED | attention = 1.05062e+06, feed_forward = 2.09971e+06, layer_norms = 2048, per_layer = 3.15238e+06, total = 1.89143e+07 |
-| Transformer parameter count: d_model = 768, n_heads = 12, d_ff = 3072, n_layers = 12 | SOLVED | attention = 2.36237e+06, feed_forward = 4.72243e+06, layer_norms = 3072, per_layer = 7.08787e+06, total = 8.50545e+07 |
+| Transformer parameter count: d_model = 512, n_heads = 8, d_ff = 2048, n_layers = 6 | SOLVED | attention = 1050624, feed_forward = 2099712, layer_norms = 2048, per_layer = 3152384, total = 18914304 |
+| Transformer parameter count: d_model = 768, n_heads = 12, d_ff = 3072, n_layers = 12 | SOLVED | attention = 2362368, feed_forward = 4722432, layer_norms = 3072, per_layer = 7087872, total = 85054464 |
 | Transformer parameter count: n_heads = 8, d_ff = 2048, n_layers = 6 | NEEDS_INPUT | ml_transformer_parameter_count needs d_model (model (embedding) dimension). Example: solve('ml_transformer_parameter_cou |
 | Transformer parameter count: d_model = 512, n_heads = 8, d_ff = 2048, n_layers = 6, zz = 1 | UNRECOGNIZED_FORMAT | I could not match this question to a documented form, so I will not guess. Every form: data_science_ml_ai999x.templates( |
 | Transformer parameter count: d_model = 100, n_heads = 8, d_ff = 400, n_layers = 2 | INVALID_INPUT | Parameter count of a transformer encoder: d_model must be divisible by n_heads. |
